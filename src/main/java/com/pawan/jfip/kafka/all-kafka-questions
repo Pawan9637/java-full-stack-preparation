@@ -1,0 +1,28 @@
+
+Kafka Questions:
+
+00-difference-between-sync-and-async-communication.md
+01-what-is-kafka.md
+02-why-kafka-is-used-in-microservices.md
+03-producer-vs-consumer-in-kafka.md
+04-what-is-topic-in-kafka.md
+05-what-is-partition-in-kafka.md
+06-what-is-offset-in-kafka.md
+07-what-is-consumer-group-in-kafka.md
+08-how-kafka-provides-scalability.md
+09-how-services-communicate-using-kafka.md
+10-why-kafka-is-better-than-rest-api-for-async-communication.md
+
+
+---- Go to ChatGpt(11 to 20) if you want readability : https://chatgpt.com/g/g-p-697ddb1905dc8191bf6213ef16d2cc90/c/6a17190c-8564-8322-a9d7-ddc19ebe57aa------------
+
+11-how-did-you-use-kafka-in-your-project.md
+12-what-happens-if-kafka-consumer-fails.md
+13-how-do-you-handle-retries-in-kafka.md
+14-what-is-dead-letter-queue-dlq-in-kafka.md
+15-what-is-idempotency-in-kafka.md
+16-how-do-you-handle-duplicate-events-in-kafka.md
+17-how-do-you-maintain-message-ordering-in-kafka.md
+18-what-happens-if-kafka-server-goes-down.md
+19-how-do-you-monitor-kafka-in-production.md
+20-real-challenges-faced-while-working-with-kafka.md

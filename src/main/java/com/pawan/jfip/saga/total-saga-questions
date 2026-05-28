@@ -1,0 +1,25 @@
+saga/
+
+IMP ---> If you are not comfortable reading here
+         go with this chatGpt notes ---> https://chatgpt.com/c/6a143c22-1988-83a4-b586-9c4642e4e53b
+
+
+00-why-saga-pattern-was-introduced-in-microservices.md
+01-what-is-saga-pattern.md
+02-why-not-use-transactional-in-microservices.md
+03-explain-saga-with-real-time-example.md
+04-what-is-compensation-transaction.md
+05-choreography-vs-orchestration.md
+06-how-kafka-helps-in-saga.md
+07-what-happens-if-one-service-fails.md
+08-how-do-you-handle-retries.md
+
+---------------Study Kafka then Jump to this Questions ---------------
+
+09-what-is-idempotency.md
+10-how-do-you-handle-duplicate-events.md
+11-what-is-eventual-consistency.md
+12-how-do-you-monitor-saga-transactions.md
+13-what-happens-if-compensation-fails.md
+14-saga-vs-two-phase-commit.md
+15-real-challenges-faced-in-saga-pattern.md

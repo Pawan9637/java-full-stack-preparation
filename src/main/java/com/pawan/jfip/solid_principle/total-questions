@@ -1,0 +1,36 @@
+# SOLID Principle Questions
+
+01-what-are-solid-principles.md
+02-what-is-single-responsibility-principle-srp.md
+03-real-time-example-of-single-responsibility-principle.md
+04-what-is-open-closed-principle-ocp.md
+05-real-time-example-of-open-closed-principle.md
+06-what-is-liskov-substitution-principle-lsp.md
+07-real-time-example-of-liskov-substitution-principle.md
+08-what-is-interface-segregation-principle-isp.md
+09-real-time-example-of-interface-segregation-principle.md
+10-what-is-dependency-inversion-principle-dip.md
+11-how-spring-boot-follows-dependency-inversion-principle.md
+12-what-is-tight-coupling-vs-loose-coupling.md
+13-how-does-dependency-injection-help-in-loose-coupling.md
+14-how-solid-principles-help-in-microservices.md
+15-real-time-solid-principles-used-in-your-project.md
+16-what-happens-if-solid-principles-are-not-followed.md
+17-interface-vs-abstract-class-in-solid-principles.md
+18-how-to-identify-srp-violation-in-code.md
+19-how-strategy-pattern-supports-open-closed-principle.md
+20-how-did-you-use-solid-principles-in-spring-boot-project.md
+
+
+IMP from above questions:
+
+   01. What are SOLID principles?
+   02. SRP
+   03. OCP
+   04. DIP
+   05. Tight coupling vs Loose coupling
+   06. Dependency Injection
+   07. How Spring Boot follows DIP
+   08. SOLID principles in your project
+   09. Problems if SOLID not followed
+   10. Interface vs Abstract Class
