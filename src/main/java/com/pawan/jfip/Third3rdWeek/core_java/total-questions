@@ -1,0 +1,174 @@
+--
+
+# Core Java — Question Files
+
+01-what-is-the-difference-between-jdk-jre-and-jvm.md
+02-how-jvm-works-internally.md
+03-heap-vs-stack-memory.md
+04-what-is-garbage-collection.md
+05-how-garbage-collection-works.md
+06-what-is-memory-leak-in-java.md
+07-what-is-string-pool.md
+08-why-string-is-immutable.md
+09-difference-between-string-stringbuilder-and-stringbuffer.md
+10-difference-between-equals-and-double-equals.md
+11-what-is-hashcode-and-equals-contract.md
+12-what-is-pass-by-value-in-java.md
+13-final-vs-finally-vs-finalize.md
+14-what-is-static-keyword.md
+15-can-we-override-static-methods.md
+16-can-we-overload-static-methods.md
+17-what-is-wrapper-class.md
+18-autoboxing-vs-unboxing.md
+19-what-is-serialization.md
+20-what-is-transient-keyword.md
+21-what-is-cloneable-interface.md
+22-deep-copy-vs-shallow-copy.md
+23-what-is-enum-in-java.md
+24-what-is-reflection-in-java.md
+25-real-world-core-java-questions-from-projects.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+These are the questions I would absolutely prepare.
+
+```text
+01-what-is-the-difference-between-jdk-jre-and-jvm.md
+03-heap-vs-stack-memory.md
+04-what-is-garbage-collection.md
+07-what-is-string-pool.md
+08-why-string-is-immutable.md
+09-difference-between-string-stringbuilder-and-stringbuffer.md
+10-difference-between-equals-and-double-equals.md
+11-what-is-hashcode-and-equals-contract.md
+12-what-is-pass-by-value-in-java.md
+13-final-vs-finally-vs-finalize.md
+14-what-is-static-keyword.md
+19-what-is-serialization.md
+22-deep-copy-vs-shallow-copy.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text
+JDK vs JRE vs JVM
+
+Heap vs Stack
+
+Garbage Collection
+
+String Pool
+
+Why String is Immutable
+
+equals() vs ==
+
+hashCode() and equals()
+
+final vs finally vs finalize
+
+Static Keyword
+```
+
+---
+
+# Very Common Follow-Up Questions
+
+```text
+What happens when a Java program starts?
+
+Where are String objects stored?
+
+Can String Pool cause memory issues?
+
+How does HashMap use hashCode() and equals()?
+
+Why is String immutable if we can create new Strings?
+
+Why are wrapper classes needed?
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These questions separate real understanding from memorization:
+
+```text
+Why is String immutable?
+
+Explain memory structure of a Java application.
+
+What happens inside JVM when you execute main()?
+
+How does garbage collection decide what to remove?
+
+Can static methods be overridden?
+
+What is the difference between compile-time and runtime memory?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If you want maximum interview coverage:
+
+```text
+01-what-is-the-difference-between-jdk-jre-and-jvm.md
+03-heap-vs-stack-memory.md
+04-what-is-garbage-collection.md
+07-what-is-string-pool.md
+08-why-string-is-immutable.md
+09-difference-between-string-stringbuilder-and-stringbuffer.md
+10-difference-between-equals-and-double-equals.md
+11-what-is-hashcode-and-equals-contract.md
+12-what-is-pass-by-value-in-java.md
+13-final-vs-finally-vs-finalize.md
+```
+
+These alone cover a huge percentage of Core Java discussions.
+
+---
+
+# Suggested Next Order
+
+```text
+Core Java
+     ↓
+Collections
+     ↓
+Java 8
+     ↓
+Multithreading
+     ↓
+SQL
+     ↓
+Security
+     ↓
+Docker
+     ↓
+Kubernetes
+     ↓
+AWS
+```
+
+### One Small Change I'd Recommend
+
+After **Core Java**, do **Collections** immediately.
+
+Reason:
+
+```text
+Core Java
+   ↓
+Collections
+   ↓
+Java 8 Streams
+```
+
+These three topics are heavily connected and are often asked together in the same interview round.

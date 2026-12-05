@@ -1,0 +1,195 @@
+Perfect.
+
+For 5 years experience, **Multithreading is not asked as deeply as Collections or Spring Boot**, but interviewers love asking a few strong concurrency questions because they quickly reveal whether someone understands Java internals.
+
+---
+
+# Multithreading — Question Files
+
+01-what-is-process-vs-thread.md
+
+02-what-is-multithreading.md
+
+03-thread-life-cycle-in-java.md
+
+04-runnable-vs-callable.md
+
+05-how-to-create-a-thread-in-java.md
+
+06-what-is-synchronization.md
+
+07-why-do-we-need-synchronization.md
+
+08-synchronized-method-vs-synchronized-block.md
+
+09-what-is-race-condition.md
+
+10-what-is-deadlock.md
+
+11-how-to-prevent-deadlock.md
+
+12-what-is-volatile-keyword.md
+
+13-volatile-vs-synchronized.md
+
+14-what-is-thread-safety.md
+
+15-what-is-concurrenthashmap.md
+
+16-how-concurrenthashmap-works-internally.md
+
+17-what-is-executorservice.md
+
+18-what-is-thread-pool.md
+
+19-advantages-of-thread-pool.md
+
+20-what-is-future-and-completablefuture.md
+
+21-what-is-lock-interface.md
+
+22-reentrantlock-vs-synchronized.md
+
+23-parallel-stream-vs-multithreading.md
+
+24-how-did-you-use-multithreading-in-your-project.md
+
+25-most-common-multithreading-interview-scenarios.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+If I were preparing for a 5-year interview, I would focus on:
+
+```text id="k8l1vx"
+01-what-is-process-vs-thread.md
+04-runnable-vs-callable.md
+06-what-is-synchronization.md
+08-synchronized-method-vs-synchronized-block.md
+09-what-is-race-condition.md
+10-what-is-deadlock.md
+12-what-is-volatile-keyword.md
+13-volatile-vs-synchronized.md
+15-what-is-concurrenthashmap.md
+17-what-is-executorservice.md
+18-what-is-thread-pool.md
+20-what-is-future-and-completablefuture.md
+24-how-did-you-use-multithreading-in-your-project.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text id="tbpssq"
+Process vs Thread
+
+Synchronization
+
+Race Condition
+
+Deadlock
+
+volatile
+
+ConcurrentHashMap
+
+ExecutorService
+
+Thread Pool
+```
+
+---
+
+# Very Common Follow-Up Questions
+
+```text id="bc6b7q"
+Why do we need synchronization?
+
+What problem does volatile solve?
+
+How does ConcurrentHashMap achieve thread safety?
+
+Why should we use thread pools instead of creating threads manually?
+
+What happens when two threads update the same variable?
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These are commonly asked to experienced developers:
+
+```text id="vk6c9u"
+Explain a race condition with real example.
+
+How does ConcurrentHashMap work internally?
+
+What is the difference between synchronized and volatile?
+
+How does ExecutorService manage threads?
+
+Where did you use CompletableFuture in your project?
+
+Did you face any thread-safety issues in production?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If your goal is maximum interview coverage:
+
+```text id="n6l7kw"
+01-what-is-process-vs-thread.md
+06-what-is-synchronization.md
+09-what-is-race-condition.md
+10-what-is-deadlock.md
+12-what-is-volatile-keyword.md
+13-volatile-vs-synchronized.md
+15-what-is-concurrenthashmap.md
+17-what-is-executorservice.md
+18-what-is-thread-pool.md
+20-what-is-future-and-completablefuture.md
+```
+
+These questions cover the majority of Multithreading discussions in Java interviews.
+
+---
+
+# Recommended Next Topic
+
+```text id="e9n3dt"
+Multithreading
+      ↓
+SQL
+      ↓
+Spring Security
+      ↓
+Docker
+      ↓
+Kubernetes
+      ↓
+AWS
+      ↓
+Angular / React
+```
+
+### One Important Note
+
+For a 5-year Java developer, interviewers rarely ask extremely deep JVM concurrency internals.
+
+Focus on:
+
+* Synchronization
+* Race Condition
+* Deadlock
+* volatile
+* ConcurrentHashMap
+* ExecutorService
+* Thread Pool
+* CompletableFuture
+
+These are the questions most frequently asked in real interviews.

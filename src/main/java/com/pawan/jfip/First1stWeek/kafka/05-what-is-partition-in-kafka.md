@@ -2,7 +2,8 @@
 
 ## One-Line Interview Answer
 
-> In Kafka, a Partition is a smaller division of a Topic that stores messages in ordered sequence and helps Kafka achieve parallel processing and scalability.
+> In Kafka, a Partition is a smaller division of a Topic that stores messages in ordered sequence and 
+> helps Kafka achieve parallel processing and scalability.
 
 ---
 

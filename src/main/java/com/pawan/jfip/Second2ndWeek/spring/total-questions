@@ -1,0 +1,132 @@
+
+# Spring Framework — Question Files
+
+These are the questions most commonly asked for 4–6 years Java developers.
+
+00-why we need spring.md
+01-what-is-spring-framework.md
+02-why-do-we-use-spring-framework.md
+03-what-is-inversion-of-control-ioc.md
+04-what-is-dependency-injection-di.md
+05-types-of-dependency-injection.md
+06-constructor-vs-setter-injection.md
+07-what-is-spring-ioc-container.md
+08-beanfactory-vs-applicationcontext.md
+09-what-is-a-spring-bean.md
+10-bean-life-cycle-in-spring.md
+11-bean-scopes-in-spring.md
+12-singleton-vs-prototype-bean-scope.md
+13-what-is-autowiring.md
+14-types-of-autowiring-in-spring.md
+15-component-vs-service-vs-repository-vs-controller.md
+16-what-is-loose-coupling-in-spring.md
+17-how-spring-achieves-loose-coupling.md
+18-what-is-aspect-oriented-programming-aop.md
+19-real-time-example-of-aop.md
+20-what-is-transaction-management-in-spring.md
+21-how-transaction-management-works-in-spring.md
+22-what-is-proxy-pattern-in-spring.md
+23-how-spring-internally-uses-design-patterns.md
+24-real-time-spring-framework-usage-in-your-project.md
+25-most-common-spring-interview-scenarios.md
+
+
+
+
+
+
+
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+If your goal is interview efficiency, start with these:
+
+```text
+01-what-is-spring-framework.md
+
+03-what-is-inversion-of-control-ioc.md
+
+04-what-is-dependency-injection-di.md
+
+06-constructor-vs-setter-injection.md
+
+07-what-is-spring-ioc-container.md
+
+08-beanfactory-vs-applicationcontext.md
+
+09-what-is-a-spring-bean.md
+
+10-bean-life-cycle-in-spring.md
+
+11-bean-scopes-in-spring.md
+
+15-component-vs-service-vs-repository-vs-controller.md
+
+18-what-is-aspect-oriented-programming-aop.md
+
+20-what-is-transaction-management-in-spring.md
+
+24-real-time-spring-framework-usage-in-your-project.md
+```
+
+---
+
+# Probability Breakdown
+
+### Almost Guaranteed (90%+)
+
+```text
+What is Spring Framework?
+What is IOC?
+What is Dependency Injection?
+What is Spring Bean?
+Bean scopes
+@Component vs @Service vs @Repository
+```
+
+### Very Common (70–90%)
+
+```text
+Constructor vs Setter Injection
+IOC Container
+Bean Lifecycle
+Transaction Management
+```
+
+### Moderate (50–70%)
+
+```text
+AOP
+Proxy Pattern
+BeanFactory vs ApplicationContext
+```
+
+---
+
+# My Recommendation
+
+The first Spring question should be:
+
+```text
+01-what-is-spring-framework.md
+```
+
+Because from that single question, interviewers usually move naturally to:
+
+```text
+Spring Framework
+ ↓
+IOC
+ ↓
+DI
+ ↓
+Bean
+ ↓
+Bean Scope
+ ↓
+Spring Boot
+```
+
+So once you master Question 01, the next 5–6 questions become much easier.

@@ -1,0 +1,173 @@
+
+# Spring Security — Question Files
+
+01-what-is-spring-security.md
+02-why-do-we-need-spring-security.md
+03-authentication-vs-authorization.md
+04-how-spring-security-works-internally.md
+05-what-is-security-filter-chain.md
+06-what-is-jwt-json-web-token.md
+07-why-jwt-is-used.md
+08-structure-of-jwt-token.md
+09-how-jwt-authentication-works.md
+10-how-do-you-implement-jwt-in-spring-boot.md
+11-what-is-userdetailsservice.md
+12-what-is-passwordencoder.md
+13-bcrypt-vs-other-password-encoders.md
+14-what-is-onceperrequestfilter.md
+15-how-do-you-validate-jwt-token.md
+16-what-is-role-based-authorization.md
+17-what-is-cors.md
+18-why-cors-is-needed.md
+19-what-is-csrf.md
+20-why-csrf-is-disabled-in-rest-apis.md
+21-session-based-authentication-vs-jwt.md
+22-what-is-oauth2.md
+23-oauth2-vs-jwt.md
+24-how-did-you-use-spring-security-in-your-project.md
+25-most-common-spring-security-production-issues.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+If your goal is maximum interview coverage:
+
+```text
+01-what-is-spring-security.md
+03-authentication-vs-authorization.md
+06-what-is-jwt-json-web-token.md
+07-why-jwt-is-used.md
+08-structure-of-jwt-token.md
+09-how-jwt-authentication-works.md
+10-how-do-you-implement-jwt-in-spring-boot.md
+12-what-is-passwordencoder.md
+14-what-is-onceperrequestfilter.md
+16-what-is-role-based-authorization.md
+17-what-is-cors.md
+19-what-is-csrf.md
+21-session-based-authentication-vs-jwt.md
+24-how-did-you-use-spring-security-in-your-project.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text
+What is Spring Security?
+
+Authentication vs Authorization
+
+What is JWT?
+
+JWT Structure
+
+JWT Authentication Flow
+
+Session vs JWT
+
+CORS
+
+CSRF
+
+Project Usage
+```
+
+---
+
+# Very Common Follow-Up Questions
+
+```text
+Why JWT instead of Session?
+
+Where is JWT stored?
+
+How do you validate JWT?
+
+Why use BCrypt?
+
+How do you secure REST APIs?
+
+How do roles work in Spring Security?
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These are commonly asked to experienced developers:
+
+```text
+Explain complete JWT flow from Login to API Access.
+
+How does OncePerRequestFilter work?
+
+What happens if JWT expires?
+
+How did you implement authorization in your project?
+
+What security issues did you face in production?
+
+How do microservices validate JWT tokens?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If you only prepare 10–12 files:
+
+```text
+03-authentication-vs-authorization.md
+06-what-is-jwt-json-web-token.md
+08-structure-of-jwt-token.md
+09-how-jwt-authentication-works.md
+10-how-do-you-implement-jwt-in-spring-boot.md
+12-what-is-passwordencoder.md
+14-what-is-onceperrequestfilter.md
+17-what-is-cors.md
+19-what-is-csrf.md
+21-session-based-authentication-vs-jwt.md
+24-how-did-you-use-spring-security-in-your-project.md
+```
+
+These cover most Spring Security interview discussions.
+
+---
+
+# Recommended Next Topic
+
+```text
+Spring Security
+       ↓
+SQL
+       ↓
+Docker
+       ↓
+Kubernetes
+       ↓
+AWS
+       ↓
+Angular
+```
+
+At this point your roadmap looks very strong:
+
+```text
+Saga
+Kafka
+SOLID
+Microservices
+Spring
+Spring Boot
+JPA/Hibernate
+Core Java
+OOPs
+Collections
+Java 8
+Multithreading
+Spring Security
+```
+
+This already covers the majority of questions asked in a typical 5-year Java Full Stack interview.

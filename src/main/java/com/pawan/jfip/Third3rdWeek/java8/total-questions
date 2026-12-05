@@ -1,0 +1,175 @@
+Perfect.
+---
+
+# Java 8 — Question Files
+
+01-what-are-the-features-introduced-in-java-8.md
+02-what-is-lambda-expression.md
+03-advantages-of-lambda-expression.md
+04-what-is-functional-interface.md
+05-built-in-functional-interfaces-in-java-8.md
+06-predicate-vs-function-vs-consumer-vs-supplier.md
+07-what-is-method-reference.md
+08-lambda-vs-method-reference.md
+09-what-is-stream-api.md
+10-how-stream-api-works-internally.md
+11-map-vs-flatmap.md
+12-filter-vs-map.md
+13-intermediate-vs-terminal-operations.md
+14-find-duplicate-elements-using-stream-api.md
+15-sort-employees-using-stream-api.md
+16-group-by-using-stream-api.md
+17-convert-list-to-map-using-stream-api.md
+18-find-second-highest-salary-using-stream-api.md
+19-what-is-optional-in-java-8.md
+20-how-optional-helps-avoid-nullpointerexception.md
+21-what-is-completablefuture.md
+22-parallel-stream-vs-stream.md
+23-date-and-time-api-in-java-8.md
+24-how-did-you-use-java-8-in-your-project.md
+25-most-common-java-8-practical-interview-questions.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+These are the questions that appear repeatedly in interviews.
+
+```text id="6u5zqk"
+02-what-is-lambda-expression.md
+04-what-is-functional-interface.md
+06-predicate-vs-function-vs-consumer-vs-supplier.md
+09-what-is-stream-api.md
+11-map-vs-flatmap.md
+12-filter-vs-map.md
+13-intermediate-vs-terminal-operations.md
+16-group-by-using-stream-api.md
+18-find-second-highest-salary-using-stream-api.md
+19-what-is-optional-in-java-8.md
+21-what-is-completablefuture.md
+24-how-did-you-use-java-8-in-your-project.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text id="5i8x5y"
+Lambda Expression
+
+Functional Interface
+
+Predicate / Function / Consumer
+
+Stream API
+
+map() vs flatMap()
+
+filter() vs map()
+
+Optional
+
+Project Usage
+```
+
+---
+
+# Very Common Practical Questions
+
+```text id="v11bns"
+Find duplicate elements.
+
+Find second highest salary.
+
+Group employees by department.
+
+Convert List<Employee> to Map.
+
+Sort employees by salary.
+
+Remove duplicates.
+
+Count occurrences of elements.
+
+Find highest salary employee.
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These are asked a lot in experienced interviews.
+
+```text id="j4f7rc"
+How does Stream API work internally?
+
+Why are Streams faster?
+
+When should we use parallel streams?
+
+What problem does Optional solve?
+
+How did you use Java 8 in your project?
+
+Where did CompletableFuture help you?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If you want maximum interview coverage:
+
+```text id="s6h2yn"
+02-what-is-lambda-expression.md
+04-what-is-functional-interface.md
+06-predicate-vs-function-vs-consumer-vs-supplier.md
+09-what-is-stream-api.md
+11-map-vs-flatmap.md
+12-filter-vs-map.md
+16-group-by-using-stream-api.md
+18-find-second-highest-salary-using-stream-api.md
+19-what-is-optional-in-java-8.md
+21-what-is-completablefuture.md
+24-how-did-you-use-java-8-in-your-project.md
+```
+
+These questions alone cover the majority of Java 8 interview discussions.
+
+---
+
+# Recommended Next Topic
+
+```text id="g6yk6h"
+Java 8
+    ↓
+Multithreading
+    ↓
+SQL
+    ↓
+Spring Security
+    ↓
+Docker
+    ↓
+Kubernetes
+    ↓
+AWS
+```
+
+### Why Multithreading Next?
+
+Because interviewers often move like this:
+
+```text id="u1l8mc"
+Streams
+   ↓
+Parallel Streams
+   ↓
+Thread Safety
+   ↓
+ExecutorService
+   ↓
+Multithreading
+```
+
+So after Java 8, the next natural topic is **Multithreading & Concurrency**.

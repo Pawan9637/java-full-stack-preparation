@@ -1,0 +1,66 @@
+1st Week(25 May to 1June): Microservice + Saga + Kafka + SOLID Principle
+
+2nd Week(13 June to 16 June): -> Spring(Today) + Springboot(Sunday at least start)
+                                 + Data JPA(15th June) + Spring Security(16th June)
+
+3rd Week(17June to  21 June) : Core Java(17th&18th) + Collection(18th & 19th) + Java 8(20th) (Buffer --> 21st)
+
+
+4th week ---------> React + Js
+
+
+Microservices Architecture
+   ↓
+Saga Pattern
+   ↓
+Kafka
+   ↓
+SOLID Principles
+   ↓
+Spring Framework
+   ↓
+Spring Boot
+   ↓
+JPA / Hibernate
+   ↓
+SQL & Database
+   ↓
+Core Java
+   ↓
+OOPs
+   ↓
+Exception Handling
+   ↓
+Collections
+   ↓
+Java 8 Streams
+   ↓
+Multithreading & Concurrency
+   ↓
+Spring Security + JWT
+   ↓
+Design Patterns
+   ↓
+REST API Best Practices
+   ↓
+Testing (JUnit, Mockito)
+   ↓
+Git
+   ↓
+Maven / Gradle
+   ↓
+Docker
+   ↓
+Kubernetes
+   ↓
+AWS
+   ↓
+CI/CD (Jenkins)
+   ↓
+Angular / React
+   ↓
+System Design Basics
+   ↓
+Project Architecture Discussion
+   ↓
+Production Support Scenarios

@@ -1,0 +1,171 @@
+---
+
+# Collections — Question Files
+
+01-what-is-java-collections-framework.md
+02-collection-vs-collections.md
+03-list-vs-set-vs-map.md
+04-arraylist-vs-linkedlist.md
+05-vector-vs-arraylist.md
+06-hashset-vs-linkedhashset-vs-treeset.md
+07-hashmap-vs-hashtable.md
+08-hashmap-vs-concurrenthashmap.md
+09-how-hashmap-works-internally.md
+10-how-hashset-works-internally.md
+11-why-hashmap-allows-one-null-key.md
+12-what-is-hashcode-and-equals-in-collections.md
+13-what-is-collision-in-hashmap.md
+14-how-does-hashmap-handle-collisions.md
+15-what-is-load-factor-in-hashmap.md
+16-what-is-initial-capacity-in-hashmap.md
+17-comparable-vs-comparator.md
+18-treemap-vs-hashmap.md
+19-what-is-fail-fast-vs-fail-safe.md
+20-iterator-vs-listiterator.md
+21-what-is-concurrentmodificationexception.md
+22-how-concurrenthashmap-works-internally.md
+23-priorityqueue-in-java.md
+24-which-collection-did-you-use-in-your-project.md
+25-most-common-collections-interview-scenarios.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+If your goal is maximum interview coverage:
+
+```text
+03-list-vs-set-vs-map.md
+04-arraylist-vs-linkedlist.md
+07-hashmap-vs-hashtable.md
+08-hashmap-vs-concurrenthashmap.md
+09-how-hashmap-works-internally.md
+10-how-hashset-works-internally.md
+12-what-is-hashcode-and-equals-in-collections.md
+13-what-is-collision-in-hashmap.md
+14-how-does-hashmap-handle-collisions.md
+17-comparable-vs-comparator.md
+18-treemap-vs-hashmap.md
+19-what-is-fail-fast-vs-fail-safe.md
+22-how-concurrenthashmap-works-internally.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text
+List vs Set vs Map
+
+ArrayList vs LinkedList
+
+HashMap vs Hashtable
+
+HashMap Internal Working
+
+HashSet Internal Working
+
+hashCode() and equals()
+
+Comparable vs Comparator
+
+HashMap vs ConcurrentHashMap
+```
+
+---
+
+# Very Common Follow-Up Questions
+
+```text
+Why does HashMap allow one null key?
+
+How does HashMap find data so quickly?
+
+What is bucket in HashMap?
+
+What happens if two keys have same hashCode?
+
+How does HashSet ensure uniqueness?
+
+Why is ConcurrentHashMap thread-safe?
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These questions come a lot in 5+ years interviews:
+
+```text
+Explain HashMap internal working step by step.
+
+How does HashMap work in Java 8?
+
+How does ConcurrentHashMap avoid locking the whole map?
+
+What happens when HashMap reaches threshold?
+
+What is fail-fast behavior?
+
+Which collection did you use most in your project and why?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If you only prepare 10–12 files, prepare these:
+
+```text
+03-list-vs-set-vs-map.md
+04-arraylist-vs-linkedlist.md
+07-hashmap-vs-hashtable.md
+08-hashmap-vs-concurrenthashmap.md
+09-how-hashmap-works-internally.md
+10-how-hashset-works-internally.md
+12-what-is-hashcode-and-equals-in-collections.md
+13-what-is-collision-in-hashmap.md
+17-comparable-vs-comparator.md
+19-what-is-fail-fast-vs-fail-safe.md
+22-how-concurrenthashmap-works-internally.md
+```
+
+These questions alone cover a huge percentage of Collections interviews.
+
+---
+
+# Recommended Next Topic
+
+```text
+Collections
+    ↓
+Java 8 Streams
+    ↓
+Multithreading
+```
+
+This is the most natural progression because interviewers often ask:
+
+```text
+HashMap
+   ↓
+ConcurrentHashMap
+   ↓
+Thread Safety
+   ↓
+Multithreading
+```
+
+and
+
+```text
+Collections
+   ↓
+List<Employee>
+   ↓
+Java 8 Streams
+   ↓
+Coding Questions
+```
+
+So after Collections, **Java 8** should be your next topic.

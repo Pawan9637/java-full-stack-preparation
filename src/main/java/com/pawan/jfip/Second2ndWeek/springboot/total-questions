@@ -1,0 +1,128 @@
+---
+
+# Spring Boot — Question Files
+
+01-what-is-spring-boot.md
+02-why-do-we-use-spring-boot.md
+03-spring-vs-spring-boot.md
+04-how-does-spring-boot-work-internally.md
+05-what-is-auto-configuration.md
+06-how-auto-configuration-works.md
+07-what-is-starter-dependency.md
+08-what-is-spring-boot-starter-parent.md
+09-what-is-application-properties-vs-application-yml.md
+10-how-do-you-manage-environment-specific-configurations.md
+11-what-are-spring-boot-profiles.md
+12-how-do-you-create-rest-apis-in-spring-boot.md
+13-what-is-responseentity.md
+14-how-do-you-handle-exceptions-in-spring-boot.md
+15-what-is-controlleradvice-and-exceptionhandler.md
+16-how-do-you-validate-request-payloads.md
+17-what-is-dto-and-why-do-we-use-it.md
+18-how-do-you-implement-pagination-and-sorting.md
+19-what-is-spring-boot-actuator.md
+20-how-do-you-monitor-spring-boot-applications.md
+21-what-are-filters-and-interceptors.md
+22-difference-between-filter-and-interceptor.md
+23-how-do-you-implement-logging-in-spring-boot.md
+24-how-did-you-use-spring-boot-in-your-project.md
+25-most-common-spring-boot-production-issues.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+These are the questions I would absolutely prepare.
+
+```text id="j6t9qc"
+01-what-is-spring-boot.md
+
+03-spring-vs-spring-boot.md
+
+05-what-is-auto-configuration.md
+
+09-what-is-application-properties-vs-application-yml.md
+
+11-what-are-spring-boot-profiles.md
+
+12-how-do-you-create-rest-apis-in-spring-boot.md
+
+13-what-is-responseentity.md
+
+14-how-do-you-handle-exceptions-in-spring-boot.md
+
+15-what-is-controlleradvice-and-exceptionhandler.md
+
+17-what-is-dto-and-why-do-we-use-it.md
+
+19-what-is-spring-boot-actuator.md
+
+24-how-did-you-use-spring-boot-in-your-project.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+
+What is Spring Boot?
+Spring vs Spring Boot
+Auto Configuration
+Profiles
+Exception Handling
+DTO
+REST APIs
+Project Usage
+```
+
+---
+
+# Very Common Follow-Ups
+
+```text id="4p0b5e"
+What happens when Spring Boot starts?
+How does @SpringBootApplication work?
+How do you externalize configuration?
+How do you validate APIs?
+How do you monitor production applications?
+```
+
+---
+
+# If You Want Interview Efficiency
+
+Focus on these first:
+
+```text id="7m3qlo"
+01-what-is-spring-boot.md
+03-spring-vs-spring-boot.md
+05-what-is-auto-configuration.md
+11-what-are-spring-boot-profiles.md
+14-how-do-you-handle-exceptions-in-spring-boot.md
+17-what-is-dto-and-why-do-we-use-it.md
+24-how-did-you-use-spring-boot-in-your-project.md
+```
+
+These alone cover a huge percentage of Spring Boot discussions in a 30–45 minute interview.
+
+---
+
+### Suggested Next Order After Spring Boot
+
+```text id="q7n4ad"
+Spring Boot
+ ↓
+JPA / Hibernate
+ ↓
+SQL
+ ↓
+Core Java
+ ↓
+Collections
+ ↓
+Java 8
+ ↓
+Multithreading
+```
+
+Once Spring Boot is done, I would move to **JPA/Hibernate**, because Spring Boot + JPA questions are often asked together in the same interview.

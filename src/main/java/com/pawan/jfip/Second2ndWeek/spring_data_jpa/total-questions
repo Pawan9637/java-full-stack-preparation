@@ -1,0 +1,135 @@
+--
+
+# JPA/Hibernate — Question Files
+
+01-what-is-jpa.md
+02-what-is-hibernate.md
+03-difference-between-jpa-and-hibernate.md
+04-how-jpa-and-hibernate-work-internally.md
+05-what-is-orm-object-relational-mapping.md
+06-what-is-entity-in-jpa.md
+07-what-is-persistence-context.md
+08-entity-life-cycle-in-jpa.md
+09-what-is-primary-key-generation-strategy.md
+10-what-is-the-difference-between-save-and-saveandflush.md
+11-what-is-the-difference-between-getbyid-and-findbyid.md
+12-what-is-fetchtype-lazy-vs-eager.md
+13-what-is-the-n-plus-one-problem.md
+14-how-to-solve-n-plus-one-problem.md
+15-what-is-cascade-type-in-jpa.md
+16-one-to-one-mapping-in-jpa.md
+17-one-to-many-mapping-in-jpa.md
+18-many-to-one-mapping-in-jpa.md
+19-many-to-many-mapping-in-jpa.md
+20-what-is-jpql.md
+21-jpql-vs-native-query.md
+22-what-is-the-first-level-cache.md
+23-how-pagination-and-sorting-work-in-jpa.md
+24-how-did-you-use-jpa-hibernate-in-your-project.md
+25-most-common-jpa-hibernate-production-issues.md
+
+---
+
+# Highest Probability Questions (Prepare First)
+
+If time is limited, prepare these first:
+
+```text id="4k2l9x"
+01-what-is-jpa.md
+02-what-is-hibernate.md
+03-difference-between-jpa-and-hibernate.md
+06-what-is-entity-in-jpa.md
+12-what-is-fetchtype-lazy-vs-eager.md
+13-what-is-the-n-plus-one-problem.md
+15-what-is-cascade-type-in-jpa.md
+17-one-to-many-mapping-in-jpa.md
+20-what-is-jpql.md
+21-jpql-vs-native-query.md
+22-what-is-the-first-level-cache.md
+24-how-did-you-use-jpa-hibernate-in-your-project.md
+```
+
+---
+
+# Almost Guaranteed Questions (90%+)
+
+```text id="8c6n2p"
+What is JPA?
+What is Hibernate?
+JPA vs Hibernate
+Lazy vs Eager Loading
+Entity
+One-to-Many Mapping
+JPQL vs Native Query
+Project Usage
+```
+
+---
+
+# Very Common Questions (70–90%)
+
+```text id="z5m7ra"
+Cascade Types
+N+1 Problem
+First-Level Cache
+findById vs getById
+Pagination & Sorting
+```
+
+---
+
+# Senior Interviewer Favorite Questions
+
+These are asked when interviewer wants to check real project experience:
+
+```text id="1t4vke"
+What production issues did you face with Hibernate?
+
+Why did you choose Lazy Loading?
+
+How did you solve N+1 queries?
+
+How did you optimize slow database calls?
+
+How did you implement pagination?
+```
+
+---
+
+# Most Important Files For Your Preparation
+
+If your goal is efficiency:
+
+```text id="v0m8hy"
+01-what-is-jpa.md
+03-difference-between-jpa-and-hibernate.md
+12-what-is-fetchtype-lazy-vs-eager.md
+13-what-is-the-n-plus-one-problem.md
+15-what-is-cascade-type-in-jpa.md
+17-one-to-many-mapping-in-jpa.md
+21-jpql-vs-native-query.md
+22-what-is-the-first-level-cache.md
+24-how-did-you-use-jpa-hibernate-in-your-project.md
+```
+
+These cover the majority of JPA/Hibernate discussions in experienced Spring Boot interviews.
+
+---
+
+### Recommended Next Topic After JPA/Hibernate
+
+```text id="9q3kbt"
+JPA/Hibernate
+      ↓
+SQL
+      ↓
+Core Java
+      ↓
+Collections
+      ↓
+Java 8 Streams
+      ↓
+Multithreading
+```
+
+Because JPA and SQL are heavily connected, SQL should be your next topic after this.

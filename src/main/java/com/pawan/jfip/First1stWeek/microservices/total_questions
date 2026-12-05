@@ -1,0 +1,103 @@
+# MS Questions
+
+01-what-are-microservices.md
+02-monolithic-vs-microservices-architecture.md
+03-why-companies-are-moving-from-monolith-to-microservices.md
+04-advantages-and-disadvantages-of-microservices.md
+05-how-did-you-use-microservices-in-your-project.md
+06-how-do-microservices-communicate-with-each-other.md
+07-synchronous-vs-asynchronous-communication.md
+08-what-is-api-gateway.md
+09-why-api-gateway-is-needed.md
+10-what-is-service-discovery.md
+11-what-is-eureka-server.md
+12-how-service-registration-and-discovery-work.md
+13-what-is-feign-client.md
+14-rest-template-vs-feign-client.md
+15-what-is-circuit-breaker-pattern.md
+16-how-resilience4j-works.md
+17-what-happens-when-one-microservice-goes-down.md
+18-how-do-you-handle-failures-in-microservices.md
+19-how-do-you-maintain-data-consistency-in-microservices.md
+20-what-is-distributed-tracing.md
+21-how-do-you-monitor-microservices.md
+22-how-do-you-handle-centralized-logging.md
+23-real-challenges-faced-in-microservices.md
+24-how-do-you-deploy-microservices.md
+25-microservices-interview-project-architecture-explanation.md
+
+
+
+
+----------------------------------------------------------------------------------
+
+---
+
+# Probability Breakdown
+
+## Almost Guaranteed (90%+)
+
+```text
+01-what-are-microservices.md
+02-monolithic-vs-microservices-architecture.md
+05-how-did-you-use-microservices-in-your-project.md
+06-how-do-microservices-communicate-with-each-other.md
+08-what-is-api-gateway.md
+13-what-is-feign-client.md
+17-what-happens-when-one-microservice-goes-down.md
+23-real-challenges-faced-in-microservices.md
+```
+
+---
+
+## Very Common (70–90%)
+
+```text
+07-synchronous-vs-asynchronous-communication.md
+10-what-is-service-discovery.md
+11-what-is-eureka-server.md
+14-rest-template-vs-feign-client.md
+15-what-is-circuit-breaker-pattern.md
+18-how-do-you-handle-failures-in-microservices.md
+```
+
+---
+
+## Nice to Have (50–70%)
+
+```text
+20-what-is-distributed-tracing.md
+21-how-do-you-monitor-microservices.md
+22-how-do-you-handle-centralized-logging.md
+24-how-do-you-deploy-microservices.md
+```
+
+---
+
+# My Recommendation
+
+Start with these 5 first:
+
+```text
+01-what-are-microservices.md
+02-monolithic-vs-microservices-architecture.md
+05-how-did-you-use-microservices-in-your-project.md
+06-how-do-microservices-communicate-with-each-other.md
+08-what-is-api-gateway.md
+```
+
+Because once these 5 are strong, almost every microservices discussion becomes easier.
+
+And just like Saga, for every question we'll use:
+
+```text
+Simple Definition
+      ↓
+Practical Example
+      ↓
+Project Example
+      ↓
+Easy Interview Closing
+```
+
+That format is ideal for senior-interviewer conversations.
