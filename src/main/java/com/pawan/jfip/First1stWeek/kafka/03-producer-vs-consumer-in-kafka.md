@@ -12,15 +12,12 @@ Producer is a service/application that:
 
 Order Service sends:
 
-```text id="q3kffu"
 OrderCreated
-```
 
 to Kafka topic.
 
 Here:
 
-```text id="7y9f2n"
 Order Service = Producer
 ```
 
